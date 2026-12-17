@@ -2,7 +2,7 @@
   "groups": [
     {
       "label": "À venir",
-      "datagroup": "upcoming",
+      "datagroup": "past",
       "events": [
         {
           "title": "Déjeuner de fin d'année",
