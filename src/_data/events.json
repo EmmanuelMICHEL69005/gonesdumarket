@@ -14,7 +14,6 @@
           "sub": "Déjeuner networking · Restaurant F2, Lyon 2e · 12h15 · Réservé aux membres",
           "speakers": "Tablées composées par métiers et secteurs : bilan 2026, perspectives 2027 et la suite des Gones",
           "badge": "Prochain événement",
-          "action": "register",
           "url": "https://yp.events/da9e468e-2352-4243-9c61-53a923e57caf/Dejeuner-de-fin-d-annee-des-Gones-du-Market"
         }
       ]
@@ -43,8 +42,8 @@
           "year": "2026",
           "sub": "Afterwork · Lyon 3, rue Corneille",
           "speakers": "Avec Léa Gueniffet — acquisition payante, ce qui marche et ce qui crame votre budget",
-          "action": "linkedin",
-          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7511366110328414208/"
+          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7511366110328414208/",
+          "action": "linkedin"
         },
         {
           "title": "Afterwork de rentrée",
@@ -54,8 +53,8 @@
           "num": "24 sept.",
           "year": "2026",
           "sub": "Afterwork · Lyon · On se retrouve et on accueille les nouveaux",
-          "action": "linkedin",
-          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7510639101440823296/"
+          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7510639101440823296/",
+          "action": "linkedin"
         },
         {
           "title": "Matinée IA Pratique",
@@ -66,8 +65,8 @@
           "year": "2026",
           "sub": "Ateliers en petit comité · Chez Ellisphere, Lyon · 24 membres",
           "speakers": "GEO (Florian Chapelier), Agents IA (Alexandre Jeanpetit), Vibe coding (Arthur Burnichon)",
-          "action": "linkedin",
-          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7474765304108244992/"
+          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7474765304108244992/",
+          "action": "linkedin"
         },
         {
           "title": "Stack Marketing & IA",
@@ -78,8 +77,8 @@
           "year": "2026",
           "sub": "Afterwork · Chez Signitic, Lyon 3e",
           "speakers": "Avec Julian Maurel, Laurent Davesne, Laura Nguyen",
-          "action": "linkedin",
-          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7455556506277593088/"
+          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7455556506277593088/",
+          "action": "linkedin"
         },
         {
           "title": "Employee Advocacy sur LinkedIn",
@@ -90,8 +89,8 @@
           "year": "2026",
           "sub": "Masterclass · Ballab Café, Les Terreaux",
           "speakers": "Avec Marie-Francine Phan, experte Social Media & Content",
-          "action": "linkedin",
-          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7444758938966802432/"
+          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7444758938966802432/",
+          "action": "linkedin"
         },
         {
           "title": "Marketing sans bullshit",
@@ -102,8 +101,8 @@
           "year": "2026",
           "sub": "Afterwork · L'Ellipse by FlexJob",
           "speakers": "Avec Audrey Digonnat, Benjamin Poirier, Adeline Dubost",
-          "action": "linkedin",
-          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7420408681860792320/"
+          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7420408681860792320/",
+          "action": "linkedin"
         }
       ]
     },
@@ -119,8 +118,8 @@
           "num": "18 déc.",
           "year": "2025",
           "sub": "Déjeuner · La Brasserie des 2 Rives, Lyon",
-          "action": "linkedin",
-          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7407429578681556992/"
+          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7407429578681556992/",
+          "action": "linkedin"
         },
         {
           "title": "Stratégie Vidéo 2026",
@@ -131,8 +130,8 @@
           "year": "2025",
           "sub": "Afterwork · Chez Teazit, Lyon",
           "speakers": "Avec Emilien Colombain (CEO Teazit)",
-          "action": "linkedin",
-          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7402671357722771456/"
+          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7402671357722771456/",
+          "action": "linkedin"
         },
         {
           "title": "Challenge ton plan marketing 2026",
@@ -142,8 +141,8 @@
           "num": "4 nov.",
           "year": "2025",
           "sub": "Petit-déjeuner · Chez Positive Signitic, Lyon",
-          "action": "linkedin",
-          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7391760134051381248/"
+          "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7391760134051381248/",
+          "action": "linkedin"
         },
         {
           "title": "Microcanaux & Intent Data",
